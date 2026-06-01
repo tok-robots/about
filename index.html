@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Tok — Robot Policies Through Touch</title>
+        <style>
+            *,
+            *::before,
+            *::after {
+                box-sizing: border-box;
+                margin: 0;
+                padding: 0;
+            }
+
+            body {
+                font-family:
+                    -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica,
+                    Arial, sans-serif;
+                background: #ffffff;
+                color: #111111;
+                min-height: 100vh;
+                display: flex;
+                flex-direction: column;
+            }
+
+            header {
+                width: min(100% - 3rem, 46rem);
+                margin: 0 auto;
+                padding: 3rem 0 2rem;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+            }
+
+            .logo {
+                font-size: 1.5rem;
+                font-family: Georgia, "Times New Roman", Times, serif;
+                font-weight: 700;
+                letter-spacing: -0.02em;
+                color: #111111;
+            }
+
+            nav a {
+                color: #111111;
+                text-decoration: none;
+                font-size: 0.9rem;
+                transition: color 0.2s;
+            }
+
+            nav a:hover {
+                color: #555555;
+            }
+
+            main {
+                flex: 1;
+                width: min(100% - 3rem, 46rem);
+                margin: 0 auto;
+                padding: 4rem 0;
+                text-align: left;
+            }
+
+            .hero {
+                max-width: 100%;
+            }
+
+            .copy {
+                max-width: 100%;
+            }
+
+            h1 {
+                font-size: clamp(2.25rem, 5vw, 3.75rem);
+                font-family: Georgia, "Times New Roman", Times, serif;
+                font-weight: 400;
+                letter-spacing: -0.025em;
+                line-height: 1.08;
+                color: #111111;
+                margin-bottom: 2.5rem;
+            }
+
+            .accent {
+                color: inherit;
+            }
+
+            .description {
+                font-size: 1rem;
+                line-height: 1.75;
+                color: #111111;
+                max-width: 100%;
+            }
+
+            .description p {
+                max-width: 100%;
+            }
+
+            .description p + p {
+                margin-top: 1.4rem;
+            }
+
+            footer {
+                width: min(100% - 3rem, 46rem);
+                margin: 0 auto;
+                padding: 2rem 0 3rem;
+                text-align: left;
+                font-size: 0.8rem;
+                color: #777777;
+                border-top: 1px solid #eeeeee;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <div class="logo">Tok</div>
+            <nav>
+                <a>Contact</a>
+            </nav>
+        </header>
+
+        <main>
+            <div class="hero">
+                <section class="copy">
+                    <h1>
+                        Beyond <span class="accent">vision</span> and
+                        <span class="accent">proprioception</span>
+                    </h1>
+                    <div class="description">
+                        <p>
+                            We believe touch is a fundamental yet underutilized
+                            source of information for intelligent robots. Our
+                            goal is to develop tactile-aware systems that use
+                            physical interaction to better understand the world
+                            and operate effectively in unstructured, dynamic
+                            environments.
+                        </p>
+                        <p>
+                            It is completely unintuitive to imagine operating in
+                            the physical world without touch. Even in the
+                            simplest pick-and-place task, we cannot ignore our
+                            expectations about what we should feel. Without
+                            vision, you are still able to discern between
+                            successfully grabbing an item and it falling through
+                            your hands.
+                        </p>
+                        <p>
+                            Touch provides a direct measure of physical
+                            interaction that is fast, invariant to most
+                            conditions, and easier to parse. A robot can infer
+                            whether a grasp is secure, whether an object has
+                            slipped, or whether a manipulation attempt has
+                            succeeded solely from tactile feedback. By
+                            integrating the fast and lower-dimensional tactile
+                            data with slower and richer vision, we might
+                            complete a stronger representation of the physical
+                            world. This hope motivates the exploration of data
+                            beyond anything currently explored in vision and
+                            robotics scaling.
+                        </p>
+                        <p>
+                            By integrating touch with vision and action, we aim
+                            to build systems that are able to generalize across
+                            conditions that vision and current modes of
+                            perception fail in. Varied lighting, occlusions, and
+                            novel same-class items are all areas where we
+                            suspect that tactile information provides a
+                            significant gain in performance and reliability.
+                        </p>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <footer>&copy; 2026 Tok</footer>
+    </body>
+</html>
